@@ -14,16 +14,16 @@ services:
       - db
       - redis
 
-    db:
+  db:
       image: postgres
       environment:
         POSTGRES_PASSWORD: postgres
         POSTGRES_DB: devops
       
-    redis:
+  redis:
       image: redis
 
-    nginx:
+  nginx:
       image: nginx
       ports:
         - "80:80"
